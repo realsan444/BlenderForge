@@ -1,0 +1,313 @@
+{
+  "budget": 120000,
+  "materials": {
+    "violet": "7557ee",
+    "snow": "edf4ff",
+    "ink": "1a1831"
+  },
+  "parts": [
+    {
+      "name": "Body",
+      "type": "sphere",
+      "material": "violet",
+      "at": [
+        0,
+        0,
+        1.18
+      ],
+      "size": [
+        1.54,
+        1.2,
+        1.65
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "taper": -0.23
+    },
+    {
+      "name": "Head",
+      "type": "box",
+      "material": "snow",
+      "at": [
+        0,
+        0,
+        2.4
+      ],
+      "size": [
+        2.22,
+        1.53,
+        1.64
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "bevel": 0.52,
+      "steps": 7
+    },
+    {
+      "name": "Mask",
+      "type": "box",
+      "material": "ink",
+      "at": [
+        0,
+        -0.69,
+        2.41
+      ],
+      "size": [
+        1.81,
+        0.38,
+        1.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "bevel": 0.18,
+      "steps": 6
+    },
+    {
+      "name": "Eye-1",
+      "type": "sphere",
+      "material": "neon",
+      "at": [
+        -0.44,
+        -0.89,
+        2.44
+      ],
+      "size": [
+        0.2,
+        0.08,
+        0.43
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "snow.004",
+      "type": "sphere",
+      "material": "snow",
+      "at": [
+        -0.88,
+        0,
+        1.12
+      ],
+      "size": [
+        0.46,
+        0.63,
+        1.03
+      ],
+      "rotation": [
+        0,
+        18,
+        0
+      ]
+    },
+    {
+      "name": "ink.005",
+      "type": "sphere",
+      "material": "ink",
+      "at": [
+        -0.42,
+        -0.12,
+        0.35
+      ],
+      "size": [
+        0.68,
+        0.92,
+        0.61
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Eye1",
+      "type": "sphere",
+      "material": "neon",
+      "at": [
+        0.44,
+        -0.89,
+        2.44
+      ],
+      "size": [
+        0.2,
+        0.08,
+        0.43
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "snow.007",
+      "type": "sphere",
+      "material": "snow",
+      "at": [
+        0.88,
+        0,
+        1.12
+      ],
+      "size": [
+        0.46,
+        0.63,
+        1.03
+      ],
+      "rotation": [
+        0,
+        -18,
+        0
+      ]
+    },
+    {
+      "name": "ink.008",
+      "type": "sphere",
+      "material": "ink",
+      "at": [
+        0.42,
+        -0.12,
+        0.35
+      ],
+      "size": [
+        0.68,
+        0.92,
+        0.61
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "strand",
+      "name": "Wire",
+      "material": "ink",
+      "points": [
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0.03,
+          0,
+          3.41
+        ],
+        [
+          0.37,
+          0,
+          3.79
+        ]
+      ],
+      "radius": 0.055
+    },
+    {
+      "name": "Tip",
+      "type": "sphere",
+      "material": "violet",
+      "at": [
+        0.37,
+        0,
+        3.79
+      ],
+      "size": [
+        0.39,
+        0.39,
+        0.39
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "bones": [
+    {
+      "name": "Root",
+      "head": [
+        0,
+        0,
+        0
+      ],
+      "tail": [
+        0,
+        0,
+        1.62
+      ],
+      "parts": [
+        "Body",
+        "snow.004",
+        "ink.005",
+        "snow.007",
+        "ink.008"
+      ]
+    },
+    {
+      "name": "Neck",
+      "parent": "Root",
+      "head": [
+        0,
+        0,
+        1.62
+      ],
+      "tail": [
+        0,
+        0,
+        2.8
+      ],
+      "parts": [
+        "Head",
+        "Mask",
+        "Eye-1",
+        "Eye1",
+        "Wire",
+        "Tip"
+      ]
+    }
+  ],
+  "tracks": [
+    {
+      "bone": "Neck",
+      "keys": [
+        [
+          1,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          24,
+          [
+            0,
+            30,
+            8
+          ]
+        ],
+        [
+          48,
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "objects": 13,
+  "triangles": 718,
+  "warnings": [],
+  "errors": [],
+  "fixes": [],
+  "blender": "5.3.1",
+  "files": {
+    "model.blend": 715384,
+    "model.glb": 56504,
+    "model.png": 528934
+  }
+}

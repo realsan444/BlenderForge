@@ -1,0 +1,295 @@
+{
+  "budget": 120000,
+  "materials": {
+    "leather": "412039",
+    "brass": {
+      "color": "efa637",
+      "metallic": 0.57
+    },
+    "gem": {
+      "color": "38bdff",
+      "emission": 0.45
+    }
+  },
+  "parts": [
+    {
+      "name": "leather.000",
+      "type": "box",
+      "material": "leather",
+      "at": [
+        0,
+        0,
+        0.76
+      ],
+      "size": [
+        0.24,
+        0.26,
+        1.29
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "bevel": 0.06
+    },
+    {
+      "name": "brass.001",
+      "type": "cylinder",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        0.25
+      ],
+      "size": [
+        0.34,
+        0.34,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 10
+    },
+    {
+      "name": "brass.002",
+      "type": "cylinder",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        0.44
+      ],
+      "size": [
+        0.34,
+        0.34,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 10
+    },
+    {
+      "name": "brass.003",
+      "type": "cylinder",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        0.63
+      ],
+      "size": [
+        0.34,
+        0.34,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 10
+    },
+    {
+      "name": "brass.004",
+      "type": "cylinder",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        0.8200000000000001
+      ],
+      "size": [
+        0.34,
+        0.34,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 10
+    },
+    {
+      "name": "brass.005",
+      "type": "cylinder",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        1.01
+      ],
+      "size": [
+        0.34,
+        0.34,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 10
+    },
+    {
+      "name": "brass.006",
+      "type": "cylinder",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        1.2
+      ],
+      "size": [
+        0.34,
+        0.34,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 10
+    },
+    {
+      "name": "brass.007",
+      "type": "ico",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        0.11
+      ],
+      "size": [
+        0.52,
+        0.52,
+        0.48
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "brass.008",
+      "type": "box",
+      "material": "brass",
+      "at": [
+        0,
+        0,
+        1.42
+      ],
+      "size": [
+        1.73,
+        0.35,
+        0.26
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "bevel": 0.08
+    },
+    {
+      "name": "gem.009",
+      "type": "ico",
+      "material": "gem",
+      "at": [
+        0,
+        -0.21,
+        1.42
+      ],
+      "size": [
+        0.48,
+        0.28,
+        0.49
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "steel.010",
+      "type": "cone",
+      "material": "steel",
+      "at": [
+        0,
+        0,
+        2.98
+      ],
+      "size": [
+        0.86,
+        0.28,
+        2.92
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 4,
+      "top": 0.73
+    },
+    {
+      "name": "steel.011",
+      "type": "cone",
+      "material": "steel",
+      "at": [
+        0,
+        0,
+        4.77
+      ],
+      "size": [
+        0.628,
+        0.204,
+        0.67
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "segments": 4
+    },
+    {
+      "name": "gem.012",
+      "type": "box",
+      "material": "gem",
+      "at": [
+        0,
+        -0.128,
+        2.76
+      ],
+      "size": [
+        0.06,
+        0.033,
+        2.32
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "bevel": 0.01
+    }
+  ],
+  "studio": {
+    "view": [
+      3,
+      -8,
+      2
+    ]
+  }
+}
