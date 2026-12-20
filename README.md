@@ -35,7 +35,7 @@ Feature availability depends on the current implementation.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/blenderforge.git
+git clone https://github.com/realsan444/BlenderForge.git
 cd blenderforge
 ```
 
